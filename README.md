@@ -1,13 +1,14 @@
-<h1 align="center">Welcome, I'm Abdelhamid</h1>
+<h3 align="center">Hi, I'm Abdelhamid</h1>
 
 ---
 
+Open to coolabration  
+
 ## About Me
 
-- I’m a Computer Science student at the University of Basrah (Stage 3).
-- I’m passionate about fullstack, algorithms, and solving real problems through code.
-- I enjoy learning new technologies and building useful things.
-- Always open to collaboration and new opportunities.
+- CS student (Stage 4).
+- I very like math, and building mathTool, I like also programming specially the low level ones.
+- The person who will solve : P == NP . is me.. . just we want alogrithm convert (K^n) to O(n^k). 
 
 ---
 
@@ -38,6 +39,6 @@
 
 ## Contact
 
-- Email: [abdulhamidkhalaf1@gmail.com](mailto:abdulhamidkhalaf1@gmail.com)
+- Email: [abdulhamidkhalaf1@gmail.com](mailto:abdulhamidkhalaf1@gmail.com)  (( you can offer me for job if you like )).
 - LinkedIn: [abdulhamid-khalaf](https://www.linkedin.com/in/abdulhamid-khalaf/)
-- Discord: s3eet
+- Discord: s3eet  (( for any personal message you can message me or even ask to call me. ))
