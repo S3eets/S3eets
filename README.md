@@ -27,16 +27,6 @@ Open to coolabration
 
 ---
 
-## GitHub Insights
-
-<p align="center">
-
-  <img src="https://nirzak-streak-stats.vercel.app/?user=S3eets&theme=default&hide_border=false" />
-  
-</p>
-
----
-
 ## Contact
 
 - Email: [abdulhamidkhalaf1@gmail.com](mailto:abdulhamidkhalaf1@gmail.com)  (( you can offer me for job if you like )).
